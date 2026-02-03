@@ -1,0 +1,15 @@
+# --- Cimientos del Servidor ---
+flask                   # El motor web principal para manejar las rutas y la lógica del backend.
+flask-cors              # Habilita el intercambio de recursos de origen cruzado (CORS) para conectar con el frontend.
+python-dotenv           # Carga variables de entorno desde el archivo .env para proteger llaves secretas.
+
+# --- Gestión de Datos (Parcelas y Suelos) ---
+psycopg2-binary         # Driver de bajo nivel para permitir la conexión de Python con PostgreSQL.
+flask-sqlalchemy        # El ORM que permite manejar las tablas de parcelas como objetos de Python.
+
+# --- Inteligencia Artificial y Diagnóstico ---
+google-generativeai     # SDK oficial para integrar Gemini 3 (análisis de plagas y simulaciones).
+requests                # Permite realizar peticiones externas (ej. obtener el clima de una coordenada).
+
+# --- Seguridad y Autenticación ---
+python-jose[cryptography] # Valida los tokens JWT de Clerk para asegurar que cada usuario vea solo sus datos.

@@ -1,0 +1,18 @@
+# --- Python Bytecode (Basura generada al correr) ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Entornos Virtuales (Pesado, no subir) ---
+venv/
+env/
+.venv/
+
+# --- Variables de Entorno (SECRETOS - NO SUBIR NUNCA) ---
+.env
+
+# --- IDEs y OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
